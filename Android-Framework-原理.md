@@ -1,4 +1,5 @@
 ##App启动过程
+
 ![App启动过程](https://ws2.sinaimg.cn/large/006tNc79gy1fpj9mbsaiyj30qo0k040m.jpg)
 1. 点击桌面App图标,Launcher进程采用Binder IPC向system_server进程发起startActivity请求
 2. system_server进程接收到请求后,向zygote进程发送创建进程的请求
@@ -10,6 +11,7 @@
 8. App便正式启动，开始进入Activity生命周期，执行完onCreate/onStart/onResume方法，UI渲染结束后便可以看到App的主界面
 
 ##Android开机流程
+
 ![Android开机流程](https://ws3.sinaimg.cn/large/006tNc79gy1fpj3ftf2onj30pg0rdacq.jpg)
 #### BootLoader引导
 当按开机键的时候，引导芯片开始从固化在ROM的预设代码开始执行，然后加载引导程序到RAM
